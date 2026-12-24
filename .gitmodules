@@ -1,0 +1,3 @@
+[submodule "zipformer-rattle"]
+	path = zipformer-rattle
+	url = https://github.com/ttv20/zipformer-rattle

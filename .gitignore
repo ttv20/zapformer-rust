@@ -1,0 +1,6 @@
+.toolchain
+build/
+__pycache__/
+*.zap
+*.zfp
+*.tzf
